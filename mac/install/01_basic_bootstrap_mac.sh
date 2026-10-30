@@ -122,6 +122,7 @@ casks_extra=(
     dockdoor
     bitwarden
     tailscale
+    telegram
     # localsend
     iina
     figma
