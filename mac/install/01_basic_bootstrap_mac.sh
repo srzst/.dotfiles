@@ -109,6 +109,7 @@ casks_extra=(
     capacities
     readdle-spark
     craft
+    upnote
 
     # 파일 / 클라우드
     # keka
@@ -122,12 +123,11 @@ casks_extra=(
     dockdoor
     bitwarden
     tailscale
-    telegram
+    telegram-desktop
     # localsend
     iina
     figma
-    spotify
-    telegram
+    # spotify
     kakaotalk
     blip
     adguard
