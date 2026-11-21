@@ -33,7 +33,9 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "/opt/homebrew/opt/nvm/nvm.sh" ]                    && \. "/opt/homebrew/opt/nvm/nvm.sh"
 [ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"
 
-pip() { /opt/homebrew/opt/python@3.14/bin/python3.14 -m pip "$@" --break-system-packages; }
+# pip() { /opt/homebrew/opt/python@3.14/bin/python3.14 -m pip "$@" --break-system-packages; }
+pip() { /opt/homebrew/bin/python3 -m pip "$@" --break-system-packages; }
+
 alias python="/opt/homebrew/bin/python3"
 alias python3="/opt/homebrew/bin/python3"
 
