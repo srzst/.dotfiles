@@ -161,3 +161,22 @@ Copy-Item "$HOME\.dotfolders\windows\Raycast\settings_v2.db" "$env:LOCALAPPDATA\
 ## 로그
 
 설치 완료 후 `~\install_windows_YYYYMMDD_HHmmss.log` 확인.
+
+## 추후 업데이트 내용
+
+- **Microsoft Store (`msstore`) 앱 자동 설치 지원:** `Canary Mail App` (`9MT5MZ5H9WL6`) 등 스토어 전용 앱을 위해 `$msstoreApps` 배열 및 `winget install --id <ID> --source msstore --exact` 설치 루프를 추가합니다.
+- **문서·목록 현행화:** 실제 스크립트(`install_windows.ps1`) 구성과 맞춰 `TARGET` 번호 체계 및 설치 앱 목록을 최신 상태로 정리합니다.
+  아래 오류도 체크 필요.
+
+```
+[2026-08-25 17:30:33][WARN] WARN winget 설치 실패 (exit -1978335230): Microsoft.VisualStudioCode
+[2026-08-25 17:37:01][WARN] WARN winget 설치 실패 (exit -1978335212): Wez.WezTerm
+```
+
+디스플레이 꺼짐 / 절전 모드 시간 지정 설정 앱에서 진행 필요
+이렇게 설치하면 되는데 체크 필요 → 부트스트랩 실행 시에만 안되는 건에 관해 정리 필요
+
+```
+winget install --id Microsoft.VisualStudioCode -e
+winget install --id wez.wezterm -e
+```
