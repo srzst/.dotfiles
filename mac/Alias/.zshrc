@@ -160,8 +160,26 @@ cf() {
 # ============================================================
 # 패키지 관리 (Homebrew)
 # ============================================================
+# u() {
+#     echo "=== System Update (Homebrew) ==="
+#     # sudo -v
+#     # while true; do sudo -n true; sleep 60; kill -0 "$$" || exit; done 2>/dev/null &
+#     # local _sudo_pid=$!
+
+#     export HOMEBREW_NO_ASK=1
+#     export HOMEBREW_NO_ENV_HINTS=1
+
+#     brew update
+#     brew upgrade
+#     brew upgrade --cask --greedy
+#     brew cleanup
+
+#     kill "$_sudo_pid" 2>/dev/null
+#     echo "=== Update Completed ==="
+# }
+# alias uu='u'
 u() {
-    echo "=== System Update (Homebrew) ==="
+    echo "=== System Update (Homebrew & Mac App Store) ==="
     # sudo -v
     # while true; do sudo -n true; sleep 60; kill -0 "$$" || exit; done 2>/dev/null &
     # local _sudo_pid=$!
@@ -174,7 +192,12 @@ u() {
     brew upgrade --cask --greedy
     brew cleanup
 
-    kill "$_sudo_pid" 2>/dev/null
+    if command -v mas >/dev/null 2>&1; then
+        echo "=== Mac App Store Update ==="
+        mas upgrade
+    fi
+
+    [ -n "$_sudo_pid" ] && kill "$_sudo_pid" 2>/dev/null
     echo "=== Update Completed ==="
 }
 alias uu='u'
