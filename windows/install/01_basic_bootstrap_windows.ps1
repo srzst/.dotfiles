@@ -1220,6 +1220,7 @@ Write-Host "    Canary mail app   - MS Store"
 Write-Host "    Blip              - https://blip.net/download/windows"
 Write-Host "    NAVER Whale       - https://whale.naver.com/ko/download"
 Write-Host "    Unicorn Pro       - https://getunicorn.app/ko/product/unicorn-pro/windows"
+Write-Host "    YubiKey Authenticator - https://www.yubico.com/products/yubico-authenticator/#h-download-yubico-authenticator `winget install -e --id Yubico.Authenticator` 설치 명령(검증필요)
 Write-Host "    Capacities        - https://capacities.io/download"
 Write-Host ""
 # Write-Log "INFO Raycast 튜토리얼 완료 후 아래 명령 실행:"

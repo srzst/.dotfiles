@@ -73,6 +73,7 @@ casks_common=(
     zed
     font-hack-nerd-font
     font-symbols-only-nerd-font
+    yubico-authenticator
 )
 
 # 기본(1)에만 추가되는 Casks
