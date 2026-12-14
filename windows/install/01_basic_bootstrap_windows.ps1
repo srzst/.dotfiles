@@ -92,7 +92,8 @@ $wingetApps = @(
 # 기본(1)에만 설치되는 winget 패키지 (--ignore-security-hash)
 $wingetAppsNoScope = @(
     # "ZedIndustries.Zed"
-    "Bandisoft.Bandizip"
+    # "Bandisoft.Bandizip"
+    "M2Team.NanaZip"
     "Kakao.KakaoTalk"
     # "Google.Chrome"
 )
